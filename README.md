@@ -11,8 +11,7 @@ Your bundle, your rules.
 
 - [**UCCV**](https://app.uccv.fr) — the all-in-one app that runs an
   association: members, events, money. Donations welcome.
-- **PixCSS** — pixel-art utilities for Tailwind. Private until it survives
-  the Tailwind 4 migration.
+- [**PixCSS**](https://github.com/t-lecoublet/pixcss) — pixel-art utilities for Tailwind 4
 
 **Currently**
 
